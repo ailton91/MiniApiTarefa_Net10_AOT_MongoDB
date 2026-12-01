@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="src/TaskManager.API/TaskManager.API.csproj" />
+  <Project Path="src/TaskManager.Application/TaskManager.Application.csproj" Id="5dc5b259-8398-4e08-b40f-8f9a2d63b79f" />
+  <Project Path="src/TaskManager.Domain/TaskManager.Domain.csproj" Id="28a51ef7-614d-489d-b21d-5b7b6e58d0c8" />
+  <Project Path="src/TaskManager.Infra/TaskManager.Infra.csproj" Id="fe9d4882-f760-4bf2-8ec7-1550cd1a734d" />
+</Solution>

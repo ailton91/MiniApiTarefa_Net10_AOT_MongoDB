@@ -1,0 +1,11 @@
+@TaskManager.API_HostAddress = http://localhost:5172
+
+GET {{TaskManager.API_HostAddress}}/todos/
+Accept: application/json
+
+###
+
+GET {{TaskManager.API_HostAddress}}/todos/1
+Accept: application/json
+
+###
