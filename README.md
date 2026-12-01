@@ -1,0 +1,1 @@
+# MiniApiTarefa_Net10_AOT_MongoDB
