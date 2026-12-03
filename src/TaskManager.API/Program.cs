@@ -88,11 +88,16 @@ try
     // Middleware de exceções sempre antes dos endpoints
     app.UseExceptionHandler();
 
-    if (app.Environment.IsDevelopment())
+    //if (app.Environment.IsDevelopment())
+    //{
+    //    app.MapOpenApi();
+    //    app.MapScalarApiReference();
+    //}
+    app.MapOpenApi();
+    app.MapScalarApiReference(options =>
     {
-        app.MapOpenApi();
-        app.MapScalarApiReference();
-    }
+        options.WithTitle("API .NET 10 e MongoDB Atlas - Ailton Xavier");
+    });
 
     app.MapGet("/", () => Results.Redirect("/scalar/v1"))
    .ExcludeFromDescription();
