@@ -94,6 +94,9 @@ try
         app.MapScalarApiReference();
     }
 
+    app.MapGet("/", () => Results.Redirect("/scalar/v1"))
+   .ExcludeFromDescription();
+
     // Mapeamento dos endpoints
     app.MapTarefaEndpoint();
 
@@ -101,7 +104,8 @@ try
 }
 catch (Exception ex)
 {
-    Log.Fatal(ex, "Falha crítica ao iniciar a aplicação.");
+    Log.Fatal(ex, $"Pode ser IP do MongoDB Atlas / Não foi encontrado DataBase ou Cluster / Injeção de Dependência não declarada / Vamos tentar entender =) ");
+    Log.Fatal(ex, $"Falha crítica ao iniciar a aplicação. Vamos tentar entender. {ex.Message}");
 }
 finally
 {
